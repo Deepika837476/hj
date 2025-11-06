@@ -1,0 +1,22 @@
+.white{
+    height: 80px;
+    width: 80px;
+    background-color: white;
+}
+.black{
+    height: 80px;
+    width: 80px;
+    background-color: black;
+}
+.row{
+    display: flex;
+}
+body{
+    background-color: rgb(34, 163, 163);
+}
+
+i{ font-size: 45px;
+    margin-top: 15px;
+    margin-left: 12px;
+}
+
